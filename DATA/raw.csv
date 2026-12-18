@@ -1,0 +1,101 @@
+time,place,magnitude,mag_type,depth_km,significance,network
+2026-12-17 22:40:47,"8 km SSW of Holtville, CA",2.53,ml,14.94,98,ci
+2026-12-17 21:50:17,"48 km S of Santa Isabel, Puerto Rico",2.79,md,29.23,120,pr
+2026-12-17 18:57:20,South Sandwich Islands region,4.8,mb,103.648,354,us
+2026-12-17 17:43:15,"71 km SSE of Perryville, Alaska",2.8,ml,11.1,121,ak
+2026-12-17 17:10:18,"73 km WSW of Nanwalek, Alaska",3.3,ml,73.2,168,ak
+2026-12-17 16:53:14,"Bonin Islands, Japan region",4.5,mb,511.107,312,us
+2026-12-17 16:26:51,"48 km NNE of Petersville, Alaska",3.9,ml,95.5,234,ak
+2026-12-17 15:42:26,"94 km N of Ruteng, Indonesia",4.8,mb,10.0,354,us
+2026-12-17 15:00:33,"16 km WSW of Big Lake, Alaska",2.9,ml,51.4,129,ak
+2026-12-17 14:50:41,"98 km SSE of Perryville, Alaska",3.0,ml,5.0,138,ak
+2026-12-17 14:36:57,"80 km N of Ruteng, Indonesia",5.1,mb,13.121,400,us
+2026-12-17 13:16:15,"138 km SSE of Perryville, Alaska",3.6,ml,2.6,199,ak
+2026-12-17 12:58:50,"140 km SSE of Perryville, Alaska",4.0,ml,8.1,246,ak
+2026-12-17 12:07:06,"93 km S of Adak, Alaska",4.1,ml,10.2,259,ak
+2026-12-17 11:39:22,"88 km SSE of Perryville, Alaska",3.0,ml,5.0,138,ak
+2026-12-17 10:48:08,"60 km W of Nanwalek, Alaska",2.5,ml,83.6,96,ak
+2026-12-17 10:26:24,"84 km WNW of Karluk, Alaska",2.9,ml,38.3,129,ak
+2026-12-17 10:25:11,"167 km SSE of King Cove, Alaska",4.8,mb,10.0,354,us
+2026-12-17 10:09:22,"96 km SW of Akhiok, Alaska",2.8,ml,65.1,121,ak
+2026-12-17 09:27:56,"174 km SSE of Alo, Wallis and Futuna",4.7,mb,418.973,340,us
+2026-12-17 08:49:56,"34 km NW of Whites City, New Mexico",3.6,ml,8.858,199,us
+2026-12-17 08:18:47,south of Africa,5.0,mb,10.0,385,us
+2026-12-17 07:45:01,"18 km WNW of Fishhook, Alaska",2.6,ml,5.0,104,ak
+2026-12-17 07:33:38,"59 km S of Whites City, New Mexico",2.5,ml,6.0999,96,tx
+2026-12-17 06:51:14,"278 km WNW of Pangai, Tonga",4.2,mb,320.875,271,us
+2026-12-17 06:29:44,"19 km S of Jobos, Puerto Rico",2.56,md,6.72,101,pr
+2026-12-17 05:27:34,"33 km ENE of Camiña, Chile",4.3,mb,117.373,284,us
+2026-12-17 04:50:37,"7 km NW of The Geysers, CA",2.66,md,2.0,109,nc
+2026-12-17 04:20:36,"12 km SSE of Homer, Alaska",2.5,ml,42.3,96,ak
+2026-12-17 04:19:50,"11 km WSW of Toms Place, CA",2.75,md,8.55000019073486,116,nc
+2026-12-17 03:06:09,"47 km WSW of Arauco, Argentina",4.3,mb,141.72,284,us
+2026-12-16 23:36:59,"55 km ENE of Ossora, Russia",4.9,mb,10.0,369,us
+2026-12-16 22:25:42,"6 km SW of Prineville, Oregon",2.65,ml,-1.4,108,uw
+2026-12-16 22:13:47,"20 km SSW of Petersville, Alaska",3.3,ml,68.1,168,ak
+2026-12-16 21:41:54,"Rat Islands, Aleutian Islands, Alaska",4.3,mb,165.38,284,us
+2026-12-16 21:33:25,"71 km N of Tierras Nuevas Poniente, Puerto Rico",3.09,md,19.99,147,pr
+2026-12-16 21:28:03,"13 km SW of Newport Beach, CA",2.5,ml,10.93,96,ci
+2026-12-16 21:13:02,"Rat Islands, Aleutian Islands, Alaska",5.7,mww,146.0,500,us
+2026-12-16 21:05:28,"58 km ENE of Ossora, Russia",4.6,mb,10.0,326,us
+2026-12-16 21:00:57,"8 km N of Levittown, Puerto Rico",3.4,md,104.92,178,pr
+2026-12-16 20:49:27,"64 km NE of Ossora, Russia",4.9,mb,10.0,369,us
+2026-12-16 20:14:19,"38 km SSW of Nanwalek, Alaska",2.6,ml,53.4,104,ak
+2026-12-16 19:28:12,"102 km S of Adak, Alaska",4.1,ml,10.3,259,ak
+2026-12-16 19:04:50,"37 km E of Kodiak, Alaska",2.8,ml,27.1,121,ak
+2026-12-16 18:47:56,"75 km WSW of Cantwell, Alaska",3.0,ml,114.0,138,ak
+2026-12-16 18:27:34,"42 km E of Pedro Bay, Alaska",2.8,ml,131.0,121,ak
+2026-12-16 18:02:12,"67 km SSE of Kokhanok, Alaska",2.9,ml,126.4,129,ak
+2026-12-16 17:27:26,"268 km SSW of Severo-Kuril’sk, Russia",4.8,mb,62.788,354,us
+2026-12-16 17:08:42,"22 km W of Salamatof, Alaska",2.5,ml,72.7,96,ak
+2026-12-16 13:24:26,"60 km NNE of Maketu, New Zealand",4.4,mb,230.894,298,us
+2026-12-16 11:51:36,"27 km E of Marihatag, Philippines",4.9,mb,10.0,369,us
+2026-12-16 11:28:36,"81 km ESE of Lime Village, Alaska",2.5,ml,5.0,96,ak
+2026-12-16 10:53:59,southeast of Easter Island,5.2,mww,10.0,416,us
+2026-12-16 10:45:38,"22 km NNE of Sincik, Turkey",4.5,mwr,10.0,312,us
+2026-12-16 10:30:51,"198 km SSW of Panguna, Papua New Guinea",4.5,mb,10.0,312,us
+2026-12-16 09:47:06,"277 km SSW of Severo-Kuril’sk, Russia",5.0,mb,81.994,385,us
+2026-12-16 09:12:43,"41 km E of Chignik, Alaska",2.5,ml,70.2,96,ak
+2026-12-16 08:09:02,"3 km E of Kimbe, Papua New Guinea",4.6,mb,106.562,326,us
+2026-12-16 07:36:09,"106 km NNE of Suárez, Puerto Rico",3.57,md,57.0,196,pr
+2026-12-16 07:20:21,"25 km SW of Jal, New Mexico",2.7,ml,7.1124,112,tx
+2026-12-16 06:33:50,"81 km ESE of Egegik, Alaska",2.7,ml,126.2,112,ak
+2026-12-16 06:19:23,"2 km WSW of Guánica, Puerto Rico",2.51,md,6.82,97,pr
+2026-12-16 05:59:49,"91 km SW of El Palmarcito, Mexico",5.4,mww,47.581,449,us
+2026-12-16 04:53:17,"150 km ENE of Santa Cruz das Flores, Portugal",5.0,mb,10.0,385,us
+2026-12-16 03:45:50,"231 km SE of Chiniak, Alaska",3.4,ml,5.0,178,ak
+2026-12-16 03:43:25,south of the Fiji Islands,4.3,mb,597.756,284,us
+2026-12-16 03:30:01,"226 km SE of Chiniak, Alaska",3.5,ml,5.0,188,ak
+2026-12-16 02:54:41,"38 km SSW of Skwentna, Alaska",2.7,ml,101.5,112,ak
+2026-12-16 02:43:53,"120 km WSW of Santiago de Cao, Peru",4.5,mb,35.0,312,us
+2026-12-16 02:40:26,"69 km NNW of San Antonio, Puerto Rico",3.21,md,8.66,159,pr
+2026-12-16 02:36:44,"237 km ENE of Lospalos, Timor Leste",4.4,mb,70.731,298,us
+2026-12-16 02:24:30,"119 km SE of Chignik, Alaska",2.9,ml,8.9,129,ak
+2026-12-16 02:03:39,south of the Fiji Islands,4.5,mb,532.149,312,us
+2026-12-16 01:00:48,"Bonin Islands, Japan region",5.7,mww,567.115,500,us
+2026-12-16 00:30:25,"225 km SE of Chiniak, Alaska",2.9,ml,10.0,129,us
+2026-12-15 23:37:15,"10 km ESE of Willow, Alaska",2.5,ml,9.9,96,ak
+2026-12-15 23:09:13,"100 km SE of Ugashik, Alaska",2.7,ml,5.0,112,ak
+2026-12-15 22:33:07,"79 km WSW of Karluk, Alaska",2.5,ml,62.2,96,ak
+2026-12-15 22:27:18,"229 km SE of Chiniak, Alaska",2.8,ml,10.0,121,us
+2026-12-15 22:24:53,"6 km WSW of Kahaluu-Keauhou, Hawaii",3.91,ml,22.01,358,hv
+2026-12-15 22:23:24,"25 km E of Lata, Solomon Islands",4.5,mb,96.399,312,us
+2026-12-15 22:03:17,"116 km SE of Chignik, Alaska",2.9,ml,6.2,129,ak
+2026-12-15 22:00:35,"131 km SE of Chignik, Alaska",3.9,ml,15.1,234,ak
+2026-12-15 20:50:55,"181 km SW of Nikolski, Alaska",4.6,mb,10.0,326,us
+2026-12-15 19:58:22,"17 km E of Funny River, Alaska",3.5,ml,40.9,191,ak
+2026-12-15 19:23:08,"140 km NW of Tobelo, Indonesia",4.6,mb,78.919,326,us
+2026-12-15 19:12:27,"24 km NW of Norsup, Vanuatu",5.3,mww,34.061,432,us
+2026-12-15 18:54:11,"92 km SE of Gul’cha, Kyrgyzstan",4.7,mb,10.0,340,us
+2026-12-15 18:06:19,"51 km N of Loíza, Puerto Rico",3.18,md,22.87,156,pr
+2026-12-15 17:52:06,"Bonin Islands, Japan region",4.8,mww,10.0,354,us
+2026-12-15 17:50:56,"48 km SE of Boyuibe, Bolivia",4.5,mb,556.13,312,us
+2026-12-15 17:36:00,"12 km NNW of Guffey, Colorado",2.5,ml,5.0,97,us
+2026-12-15 15:26:45,"40 km W of Palaióchora, Greece",4.5,mb,48.9,312,us
+2026-12-15 14:11:57,South Sandwich Islands region,5.2,mb,113.689,416,us
+2026-12-15 14:05:26,"271 km SSW of Pagar Alam, Indonesia",4.9,mb,10.0,369,us
+2026-12-15 13:40:26,"12 km WNW of Kalaoa, Hawaii",2.96,ml,11.15,137,hv
+2026-12-15 13:11:51,"3 km WNW of Nuing, Philippines",4.9,mb,53.597,369,us
+2026-12-15 13:01:21,"6 km NW of Sarangani, Philippines",4.7,mb,10.769,340,us
+2026-12-15 12:18:42,"23 km ENE of Golfo de Santa Clara, Mexico",3.0,ml,10.0,138,us
+2026-12-15 12:18:06,"156 km S of False Pass, Alaska",4.1,mb,24.128,259,us
